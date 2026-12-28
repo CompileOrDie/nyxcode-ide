@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nyxcode IDE: Java-Entwicklungsumgebung für Windows</title>
+<meta name="description" content="Java-IDE für Windows auf Deutsch: Maven und Gradle, JUnit, Debugger, Git, Datenbanken, KI und Markdown-Notizen in einem Programm.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nyxcode IDE: Java-IDE für Windows">
+<meta property="og:description" content="Java, Tests, Git, Datenbanken, KI und Notizen in einem Windows-Programm auf Deutsch.">
+<meta property="og:image" content="https://compileordie.github.io/nyxcode-ide/teilen.png">
+<meta name="theme-color" content="#0f1214">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt</a>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#oben"><img src="logo.svg" alt="" width="32" height="32">Nyxcode IDE</a>
+    <nav aria-label="Hauptmenü">
+      <a href="#tests">Java</a>
+      <a href="#ki">KI</a>
+      <a href="#notizen">Notizen</a>
+      <a href="#fragen">Fragen</a>
+    </nav>
+    <a class="btn" href="#laden">Laden</a>
+  </div>
+</header>
+
+<main id="inhalt">
+  <section class="hero" id="oben">
+    <div class="wrap">
+      <h1>Die Java-IDE mit Platz für deine Notizen</h1>
+      <div class="hero-side">
+        <p class="lead">Nyxcode IDE baut Projekte mit Maven oder Gradle, startet JUnit-Tests und zeigt Markdown neben dem Code. Die Oberfläche ist auf Deutsch.</p>
+        <div class="row">
+          <a class="btn" href="#laden">Nyxcode laden</a>
+          <a class="btn quiet" href="#tests">Funktionen ansehen</a>
+        </div>
+      </div>
+      <picture class="shot">
+        <source media="(max-width: 700px)" srcset="bilder/programm-klein.webp" width="958" height="985">
+        <img src="bilder/programm.webp" width="2160" height="1353" fetchpriority="high" alt="Nyxcode IDE mit dem Java-Projekt „wegpunkte“: links der Dateibaum, in der Mitte ein Vergleich mit einer geänderten Zeile, unten das Testergebnis und rechts das Gespräch mit der KI">
+      </picture>
+    </div>
+  </section>
+
+  <section id="tests">
+    <div class="wrap split">
+      <div class="text">
+        <h2>JUnit-Tests per Klick im Editor starten</h2>
+        <p class="lead">Neben jeder Testklasse und jeder Testmethode steht ein grünes Dreieck. Ein Klick führt genau diesen Test aus.</p>
+        <p>Das Ergebnis erscheint als Baum mit der Dauer jedes Tests. Bei einem Fehler springst du von dort in die gescheiterte Zeile. Das klappt mit Maven und mit Gradle.</p>
+        <p class="keys"><kbd>Strg</kbd><kbd>Umschalt</kbd><kbd>F10</kbd> startet den Test an der Schreibmarke.</p>
+      </div>
+      <img class="shot" src="bilder/tests.webp" width="958" height="1257" loading="lazy" alt="Testklasse SpeicherTest mit grünen Dreiecken am Rand, darunter 2 bestandene und 1 fehlgeschlagener Test">
+    </div>
+  </section>
+
+  <section id="ki" class="band">
+    <div class="wrap split flip">
+      <div class="text">
+        <h2>Eine KI, die nur mit deinem Ja Dateien ändert</h2>
+        <p class="lead">Sie durchsucht das Projekt und schlägt Änderungen vor. Du siehst jede zuerst als Vergleich.</p>
+        <dl>
+          <div><dt>Kostenlos über OpenRouter</dt><dd>Du meldest dich dort mit einem eigenen Konto an. Ohne Guthaben gibt es 50 Anfragen am Tag. Manche Anbieter nutzen Eingaben zum Training.</dd></div>
+          <div><dt>Kostenlos auf deinem Rechner</dt><dd>Mit Ollama lädt die App ein Modell mit 6,6 oder 14 GB. Dein Code bleibt dann bei dir. Du brauchst 8 oder 16 GB Grafikspeicher.</dd></div>
+          <div><dt>Mit eigenem Zugang</dt><dd>Claude, OpenAI, Google Gemini oder Mistral. Das Modell wechselst du im Gespräch.</dd></div>
+        </dl>
+      </div>
+      <img class="shot" src="bilder/ki.webp" width="690" height="610" loading="lazy" alt="Gespräch mit der KI: Sie erklärt eine NullPointerException und bietet Übernehmen, Ablehnen und Vergleichen an">
+    </div>
+  </section>
+
+  <section id="notizen">
+    <div class="wrap">
+      <div class="head">
+        <h2>Notizen liegen im selben Projekt wie der Code</h2>
+        <p>Markdown mit Vorschau, Tabellen und Aufgabenlisten. <code>[[Notizname]]</code> verknüpft zwei Notizen, Tags und Favoriten halten sie auffindbar. Eigene Regeln sortieren sie in Ordner, immer erst als Vorschau.</p>
+      </div>
+      <picture>
+        <source media="(max-width: 700px)" srcset="bilder/notizen-klein.webp" width="690" height="800">
+        <img class="shot" src="bilder/notizen.webp" width="1648" height="930" loading="lazy" alt="Notiz „Ideen für Wegpunkte 1.3“ links als Markdown, rechts als Vorschau mit Aufgabenliste und Tabelle">
+      </picture>
+    </div>
+  </section>
+
+  <section id="werkzeuge">
+    <div class="wrap">
+      <h2>Vom Haltepunkt bis zum Server</h2>
+      <div class="cards">
+        <article>
+          <div class="text"><h3>Java-Debugger</h3>
+          <p>Er hält am Haltepunkt an und zeigt Aufrufe und Variablen. Mit einem Java-Server verbindet er sich, während der läuft.</p></div>
+          <div class="pics">
+            <img src="bilder/debugger.webp" width="638" height="260" loading="lazy" alt="Das Programm steht in Zeile 4 der Methode doppelt">
+            <img src="bilder/variablen.webp" width="638" height="130" loading="lazy" alt="Fenster Debugger mit den Aufrufen und den Variablen wert = 21 und ergebnis = 42">
+          </div>
+        </article>
+        <article>
+          <div class="text"><h3>Datenbanken</h3>
+          <p>PostgreSQL, MySQL, MariaDB, SQL Server und SQLite. Fehlt bei <code>DELETE</code> die Bedingung, fragt die SQL-Konsole vorher nach.</p></div>
+          <div class="pics"><img src="bilder/sql.webp" width="500" height="330" loading="lazy" alt="Rückfrage „Dieser Befehl kann Daten unwiderruflich löschen“ vor einem DELETE ohne Bedingung"></div>
+        </article>
+      </div>
+      <ul class="list">
+        <li><h3>Git, GitHub und GitLab</h3><p>Einzelne Zeilen committen, Konflikte in drei Spalten lösen, Pull Requests und Pipelines sehen. Vor Passwörtern im Commit warnt die App.</p></li>
+        <li><h3>Maven und Gradle</h3><p>Die App liest Module und Java-Version aus der Build-Datei und nimmt das passende JDK.</p></li>
+        <li><h3>Terminal und SSH</h3><p>Das Terminal startet im Projektordner. Gebaute JAR-Dateien lädst du per <code>scp</code> auf deinen Server.</p></li>
+        <li><h3>HTTP-Client</h3><p>Anfragen stehen in einer <code>.http</code>-Datei und starten direkt aus dem Editor.</p></li>
+        <li><h3>Benutzerprofile</h3><p>Jedes Profil hat eigene Projekte, Konten und Einstellungen.</p></li>
+        <li><h3>Discord-Anzeige</h3><p>Dein Profil zeigt Datei, Projekt und Arbeitszeit. In den Einstellungen schaltest du das ab.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="fragen">
+    <div class="wrap faq">
+      <h2>Fragen vor dem ersten Start</h2>
+      <div>
+        <h3>Warum warnt Windows beim Öffnen?</h3>
+        <p>Die Dateien sind noch nicht signiert. SmartScreen kennt den Herausgeber deshalb nicht und kann beim ersten Start warnen.</p>
+        <h3>Was brauche ich für Java?</h3>
+        <p>Ein JDK und Maven oder Gradle, am einfachsten als Wrapper im Projekt. Für Vervollständigung und Fehleranzeige muss die VS-Code-Erweiterung „Language Support for Java“ von Red Hat installiert sein. Bauen geht auch ohne sie.</p>
+        <h3>Laufen meine Plugins aus IntelliJ?</h3>
+        <p>Nein. Farbschemata und Codevorlagen aus Open VSX lassen sich laden, Erweiterungen mit eigenem Programmcode nicht.</p>
+        <h3>Was passiert nach einem Absturz?</h3>
+        <p>Die App sichert spätestens 0,4 Sekunden nach einer Änderung und öffnet diese Fassung beim nächsten Start.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="laden" class="band">
+    <div class="wrap">
+      <div class="head">
+        <h2>Nyxcode IDE 0.8.0 für Windows laden</h2>
+        <p>Beide Dateien enthalten dasselbe Programm. Für macOS und Linux gibt es noch keine geprüfte Fassung.</p>
+      </div>
+      <div class="files">
+        <div><h3>Installer</h3><p>Mit Eintrag im Startmenü, 127 MB</p><a class="btn" href="https://github.com/CompileOrDie/nyxcode-ide/releases/download/v0.8.0/Nyxcode-IDE-Setup-0.8.0.exe">Installer laden</a></div>
+        <div><h3>Portable Version</h3><p>Startet ohne Installation, 113 MB</p><a class="btn quiet" href="https://github.com/CompileOrDie/nyxcode-ide/releases/download/v0.8.0/Nyxcode-IDE-Portable-0.8.0.exe">Portable Version laden</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#oben"><img src="logo.svg" alt="" width="28" height="28">Nyxcode IDE</a>
+    <p>Bilder aus dem Programm mit einem Beispielprojekt. Die KI-Antwort darin ist vorgegeben.</p>
+    <p class="links"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></p>
+  </div>
+</footer>
+</body>
+</html>
